@@ -4,19 +4,20 @@
 
 这是张斌的 GitHub 个人主页，也是公开项目的简明导航入口。
 
-当前研究重点是可信自主 AI 系统基础设施，以及 DCELL（数字细胞）研究方向：让自主系统拥有清晰身份，留下可验证的执行证据，保存有用经验，并在边界明确的前提下演化。
+当前研究与工程主线聚焦于 **TITMAS**（可信多智能体治理基础设施）与 **天将（Tianjiang）**（Local-First 跨智能体桌面治理总控台）——坚持私有治理核心，分阶段开放非核心互操作层（Schema、MCP 契约、离线校验器、插件模板与测试向量），并延续 DCELL（数字细胞）长期研究方向：让自主系统拥有清晰身份，留下可验证的执行证据，保存有用经验，并在边界明确的前提下演化。
 
-这个主页只负责帮助人和智能体快速理解研究方向、找到项目和识别边界。它不是任何项目的最终事实依据，也不创建运行权限、发布授权或外部认可。
+这个主页只负责帮助人和智能体快速理解研究方向、找到公开项目和识别边界。它不是任何项目的最终事实依据，也不创建运行权限、发布授权或外部认可。
 
 ## 核心公开入口
 
 1. [GitHub 个人主页](https://github.com/joy7758)——面向人的总入口。
-2. [Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo)——有边界的智能体执行证据示例。
-3. [SAEE](https://github.com/joy7758/SAEE)——智能体健康评估与候选修改评估实验。
-4. [TITMAS Agent Action Gate](https://github.com/joy7758/titmas-agent-action-gate)——证据感知的行动契约与授权边界。
-5. [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol)——带版本的身份与人格对象能力。
-6. [Digital Biosphere Architecture](https://github.com/joy7758/digital-biosphere-architecture-specification)——项目群治理与架构依据。
-7. [RedCrag](https://redcrag.cn/)——面向公众的网站入口。
+2. [AI开发交付审计官](https://github.com/joy7758/ai-delivery-auditor)——对照原始要求查漏做、查做错与返工复核的 Skill。
+3. [Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo)——有边界的智能体执行证据示例。
+4. [Agent Receipt Validator MCP](https://github.com/joy7758/agent-receipt-validator-mcp) & [Verify Agent Receipt Action](https://github.com/joy7758/verify-agent-receipt-action)——已签名智能体执行回执的离线 MCP 与 GitHub Action 校验器。
+5. [RedCrag AEP](https://github.com/joy7758/redcrag-aep)——面向智能体关键动作的执行证据配置文件与校验工具。
+6. [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol)——带版本的身份与人格对象能力。
+7. [Digital Biosphere Architecture](https://github.com/joy7758/digital-biosphere-architecture)——公开概念与术语边界入口。
+8. [RedCrag](https://redcrag.cn/)——面向公众的网站入口。
 
 ## 精选论文入口
 
@@ -73,7 +74,8 @@
 - `DBA` 负责项目群治理与架构规范。
 - `DBOS` 研究身份、生命周期、执行记录、证据引用和验证边界。
 - `SAEE` 研究可靠性、健康状态、风险、稳定性和候选修改评估。
-- `TITMAS` 保留为早期工程实验，不是 DCELL 的中央控制器。
+- `TITMAS` 是面向 AI 智能体与服务端环境的可信治理基础设施主线（私有核心 + 公开非核心互操作层），不是 DCELL 的中央控制器。
+- `天将（Tianjiang）` 是 TITMAS 治理思想的 Local-First 桌面端前哨工作台（私有核心本地内测中，下一步率先公开非核心互操作套件）。
 - `DCELL` 是当前研究方向，不是已经完成的平台或产品。
 
 这些名称属于同一长期研究脉络，但各自保留独立的责任范围和事实来源。

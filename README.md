@@ -4,6 +4,23 @@
 
 我关心的不只是“智能体能不能完成任务”，还包括几个更基本的问题：它做了什么、在什么条件下做的、留下了哪些证据、别人能不能独立检查，以及一次修改是否真的值得采用。
 
+## 当前两大主线｜TITMAS × 天将（Tianjiang）
+
+围绕「让自主 AI 智能体的行动可控、过程可查、结果可复核」，我目前沿**同一套治理内核**并行推进两条主线——**私有治理核心，开放非核心互操作层**（Schema、MCP 契约、离线校验器、插件模板与正负测试向量），欢迎开发者、研究者与 AI 智能体一起试用、挑刺与共建外围生态。
+
+| 主线 | 定位 | 公开非核心部分与当前状态 |
+| --- | --- | --- |
+| **TITMAS** | 面向 AI 智能体与服务端环境的可信治理基础设施（**Gate 行动闸门 / Receipt 回执 / Audit 审计 / Health 健康态**） | **已有公开互操作与验证资产**（原型 / 实验支持，非生产就绪）：[Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo) · [Agent Receipt Validator MCP](https://github.com/joy7758/agent-receipt-validator-mcp) · [Verify Agent Receipt Action](https://github.com/joy7758/verify-agent-receipt-action) · [RedCrag AEP](https://github.com/joy7758/redcrag-aep) · [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol) |
+| **天将（Tianjiang）** | **TITMAS 治理思想的 Local-First 桌面端前哨**——跨智能体研发治理总控台，围绕「四槽一核」（自定义微窗 / Skill 插槽 / 外部回执与轻探针 / 受监督 MCP），把行动闸门、外置防篡改信任根、改版级联重验与防停摆哨兵做成日常可用的 macOS 原生工作台 | **私有核心本地内测演进中**（尚未公开发布正式签名安装包）；下一步将率先开源**非核心互操作套件**（`skill-plug/1`、`custom-module-widget/1`、`external-cell-receipt/1` 开放 Schema、模板、测试向量与离线自检工具） |
+
+### 怎么参与（非核心开源与生态共建）
+
+我正分阶段把 **TITMAS** 与 **天将** 的非核心部分（协议规范、校验工具、适配器模板与反例测试集）向社区开放，欢迎通过以下方式参与：
+
+- **直接试用并提反例**：试用 [AI开发交付审计官](https://github.com/joy7758/ai-delivery-auditor)、[Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo) 及执行回执校验 MCP / GitHub Action，把误报、漏检和真实场景痛点通过 Issue 反馈给我；
+- **共建外围互操作生态**：后续开放天将与 TITMAS 非核心互操作套件后，欢迎一起扩展外部智能体适配器、自定义微窗模块、Skill 模板、评测基准与负例向量；
+- **清晰边界**：核心策略引擎、防绕过机制与安全信任根保持私有；公开资产用于可发现、可接入与独立验证，不代表核心开源、正式生产可用或外部采用承诺。
+
 ## 重点介绍｜AI开发交付审计官
 
 **帮你发现 AI 开发跑偏，并把工作拉回原要求。**
@@ -125,9 +142,10 @@ LangChain 官方文档中被发现和使用。
 ### 原型（`PROTOTYPE`）
 
 - `verifiable-agent-demo` 更完整的公开与私有整合路径。
+- **天将（Tianjiang）**：面向个人与研发团队的 Local-First 跨智能体桌面治理总控台（私有核心本地内测原型，尚未公开发布正式签名版；非核心互操作套件筹备开源）。
 - [TEK](https://github.com/joy7758/tek-system)：用于压力测试和候选修改评估的早期原型。
 
-TITMAS 不是 DCELL 的中央控制器。它是一项早期工程实验，应该始终可以被观察、替换、演化或绕过。目前的公开 Demo 也没有证明完整的数字细胞生命周期已经建立。
+TITMAS 不是 DCELL 的中央控制器，也不是单一强制运行时；它与桌面端前哨「天将」共同围绕可验证边界演进，核心引擎保持私有，非核心互操作资产用于公开核验与生态对接，始终可以被观察、替换或绕过。目前的公开 Demo 也没有证明完整的数字细胞生命周期已经建立。
 
 ### 研究方向（`RESEARCH_DIRECTION`）
 
@@ -188,4 +206,4 @@ TITMAS 不是 DCELL 的中央控制器。它是一项早期工程实验，应该
 
 ---
 
-项目成熟度最近一次审计快照：2026 年 8 月 8 日；论文状态最近一次核验：2026 年 8 月 15 日；外部 PR 状态最近一次核验：2026 年 9 月 24 日。仓库版本、依赖、CI 或可见范围发生变化后，以上结论都需要重新核对。
+主页结构与主线状态更新：2026 年 11 月 25 日；既有项目成熟度审计快照：2026 年 8 月 8 日；论文状态最近一次核验：2026 年 8 月 15 日；外部 PR 状态最近一次核验：2026 年 9 月 24 日。仓库版本、依赖、CI 或可见范围发生变化后，以上结论都需要重新核对。
