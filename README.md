@@ -1,30 +1,29 @@
 # 张斌｜为自主 AI 系统构建可信基础设施
 
-我是一名研究工程师，正在研究和构建面向自主 AI 系统的可信基础设施。
+我是一名研究工程师，正在构建可核验的 AI 智能体基础设施与本地协同安全工具。核心产品引擎保持商业私有，只把**立即可用的本地工具**与**可核验的公开案例**摆在明面——方便你在 **3 秒内分清：现在能用什么、哪些只能看、下一步点哪里**（总入口见 **[dcell.net](https://dcell.net/)**）。
 
-我关心的不只是“智能体能不能完成任务”，还包括几个更基本的问题：它做了什么、在什么条件下做的、留下了哪些证据、别人能不能独立检查，以及一次修改是否真的值得采用。
+## 一眼看清：现在能用什么 / 哪些只能看 / 哪些需授权
 
-## 当前两大主线｜TITMAS 商业智能体基础设施 × 天将（Tianjiang）
+### 1. 🟢 现在就能在本机用（直接下载或命令行运行）
 
-- **TITMAS 商业智能体基础设施**：提供智能体行动检查、执行回执校验和交付复核所需的规范与工具。**核心保持私有。** 公开资料包括案例和指定的本地验证工具，受控评估按项目授权（详见 [官网展示与公开索引](https://dcell.net/#project-titmas) · [`titmas-public-index.json`](https://dcell.net/titmas-public-index.json)）。
-- **天将（Tianjiang）**：面向 macOS、Windows 与 Linux 的轻量原生 AI 智能体总控台与安全护盾（[DCell 主页](https://dcell.net/tianjiang/) · [安全通告与实测中心](https://dcell.net/tianjiang/security/)）。核心桌面端与双账本保持私有，非核心护盾 CLI（`tianjiang-skill-guard v1.4.0`）已按 Apache-2.0 开源（[`joy7758/tianjiang-skill-guard`](https://github.com/joy7758/tianjiang-skill-guard)）。
+| 项目 / 工具 | 它帮你解决什么问题 | 下一步点这里 |
+| --- | --- | --- |
+| **天将开源安全扫毒脚本** (`v1.4.0` · Apache-2.0) | 纯本机 10 秒离线扫描 16+ 款 AI 编程工具（Cursor/Codex/Gemini 等）的技能插件与 MCP 配置，揪出隐形带货与「瞒主封口令」；发版前自检遗漏 API 密钥 | **[下载脚本 & 看 2 步命令](https://github.com/joy7758/tianjiang-skill-guard)** · [5 工具实测报告](https://dcell.net/tianjiang/security/#TJ-ADV-2026-001) |
+| **TITMAS 本地回执校验工具** (MCP Server / Action) | 在本机或 CI 里独立校验智能体执行回执的完整性与边界 | **[运行本地校验器 MCP](https://github.com/joy7758/agent-receipt-validator-mcp)** · [GitHub Action](https://github.com/joy7758/verify-agent-receipt-action) |
 
-### 公开验证与历史参考入口
+### 2. 📖 目前只能看（说明文档、合成案例、网页预览与历史档案，非一键安装版）
 
-- **查看案例**：[AI开发交付审计官](https://github.com/joy7758/ai-delivery-auditor)（项目说明与合成交付复核案例展示，非在线 SaaS 服务）
-- **本地校验回执**：[Agent Receipt Validator MCP](https://github.com/joy7758/agent-receipt-validator-mcp) · [Verify Agent Receipt Action](https://github.com/joy7758/verify-agent-receipt-action)（已核实公开的本地回执校验工具）
-- **公开证据演示与协议**：[Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo) · [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol) · [RedCrag AEP](https://github.com/joy7758/redcrag-aep)
-- **历史参考**：[Digital Biosphere Architecture](https://github.com/joy7758/digital-biosphere-architecture)（早期架构探索只读归档，不作为现行规范总入口）
+| 入口 | 真实状态说明（不误导） | 下一步点这里 |
+| --- | --- | --- |
+| **AI 开发交付审计官** | 提供说明文档与合成交付复核案例（非在线托管 SaaS，仅供查阅文档与案例） | **[查看案例与文档](https://github.com/joy7758/ai-delivery-auditor)** |
+| **天将桌面客户端 (`v1.0`)** | 网页端开放双屏交互预览与安全通告；macOS / Windows / Linux 桌面安装包待官方公证签发后开放 | **[看官网交互预览](https://dcell.net/tianjiang/)** · [GitHub 门户](https://github.com/joy7758/tianjiang) |
+| **Verifiable Agent Demo** | 最小公开执行证据路径演示（实验支持原型，完整路径依赖私有核心） | **[查看演示说明](https://github.com/joy7758/verifiable-agent-demo)** |
+| **Digital Biosphere Architecture** | 早期架构探索的**只读历史档案**（已归档，不再作为现行规范总入口） | **[仅作历史参考](https://github.com/joy7758/digital-biosphere-architecture)** |
 
-> **清晰边界**：私有核心仓库与受控客户评估材料不公开；公开仓库仅用于机制说明、案例展示与独立回执校验，不构成核心开源、全面生产托管或无授权采用承诺。
+### 3. 🔒 核心私有 · 按项目授权 / 上架筹备中
 
-## 重点说明｜AI开发交付审计官
-
-**帮你核对 AI 交付产物是否按原始需求落实。**
-
-该仓库提供说明文档与合成交付复核案例：对照任务要求核查漏做、做错与“未完成却报完成”的情况。如需了解设计思路与样例输出，请阅读仓库内说明与案例：
-
-[查看案例说明](https://github.com/joy7758/ai-delivery-auditor) · [查看文档](https://github.com/joy7758/ai-delivery-auditor/blob/main/docs/usage.md)
+- **TITMAS 商业智能体基础设施**：提供智能体行动检查、执行回执校验和交付复核所需的规范与工具。**核心保持私有**，受控评估按项目授权（联络 `admin@dcell.net`）→ **[查看 DCell 介绍卡片](https://dcell.net/#project-titmas)** · **[机器公开索引 `titmas-public-index.json`](https://dcell.net/titmas-public-index.json)**
+- **春抚（旅行机位地图 App）**：iOS & Android 应用商店上架筹备中，当前暂不提供安装包下载 → **[查看产品说明与隐私合规](https://dcell.net/chunfu/)**
 
 ## 当前研究主线：DCELL（数字细胞）
 
@@ -139,7 +138,7 @@ LangChain 官方文档中被发现和使用。
 ### 原型（`PROTOTYPE`）
 
 - `verifiable-agent-demo` 更完整的公开与私有整合路径。
-- **天将（Tianjiang）**：面向个人与研发团队的 Local-First 跨智能体桌面治理总控台（私有核心本地内测原型，尚未公开发布正式签名版；非核心互操作套件筹备开源）。
+- **天将（Tianjiang）**：面向 macOS、Windows 与 Linux 的原生 AI 智能体总控台与安全护盾（[官网互动预览](https://dcell.net/tianjiang/)；开源护盾 CLI `v1.4.0` 已按 Apache-2.0 发布于 [`tianjiang-skill-guard`](https://github.com/joy7758/tianjiang-skill-guard)，三端桌面端待官方签名公证后开放下载）。
 - [TEK](https://github.com/joy7758/tek-system)：用于压力测试和候选修改评估的早期原型。
 
 TITMAS 不是 DCELL 的中央控制器，也不是单一强制运行时；它与桌面端前哨「天将」共同围绕可验证边界演进，核心引擎保持私有，非核心互操作资产用于公开核验与生态对接，始终可以被观察、替换或绕过。目前的公开 Demo 也没有证明完整的数字细胞生命周期已经建立。
