@@ -4,30 +4,27 @@
 
 我关心的不只是“智能体能不能完成任务”，还包括几个更基本的问题：它做了什么、在什么条件下做的、留下了哪些证据、别人能不能独立检查，以及一次修改是否真的值得采用。
 
-## 当前两大主线｜TITMAS × 天将（Tianjiang）
+## 当前两大主线｜TITMAS 商业智能体基础设施 × 天将（Tianjiang）
 
-围绕「让自主 AI 智能体的行动可控、过程可查、结果可复核」，我目前沿**同一套治理内核**并行推进两条主线——**私有治理核心，开放非核心互操作层**（Schema、MCP 契约、离线校验器、插件模板与正负测试向量），欢迎开发者、研究者与 AI 智能体一起试用、挑刺与共建外围生态。
+- **TITMAS 商业智能体基础设施**：提供智能体行动检查、执行回执校验和交付复核所需的规范与工具。**核心保持私有。** 公开资料包括案例和指定的本地验证工具，受控评估按项目授权（详见 [官网展示与公开索引](https://dcell.net/#project-titmas) · [`titmas-public-index.json`](https://dcell.net/titmas-public-index.json)）。
+- **天将（Tianjiang）**：面向 macOS、Windows 与 Linux 的轻量原生 AI 智能体总控台与安全护盾（[DCell 主页](https://dcell.net/tianjiang/) · [安全通告与实测中心](https://dcell.net/tianjiang/security/)）。核心桌面端与双账本保持私有，非核心护盾 CLI（`tianjiang-skill-guard v1.4.0`）已按 Apache-2.0 开源（[`joy7758/tianjiang-skill-guard`](https://github.com/joy7758/tianjiang-skill-guard)）。
 
-| 主线 | 定位 | 公开非核心部分与当前状态 |
-| --- | --- | --- |
-| **TITMAS** | 面向 AI 智能体与服务端环境的可信治理基础设施（**Gate 行动闸门 / Receipt 回执 / Audit 审计 / Health 健康态**） | **已有公开互操作与验证资产**（原型 / 实验支持，非生产就绪）：[Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo) · [Agent Receipt Validator MCP](https://github.com/joy7758/agent-receipt-validator-mcp) · [Verify Agent Receipt Action](https://github.com/joy7758/verify-agent-receipt-action) · [RedCrag AEP](https://github.com/joy7758/redcrag-aep) · [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol) |
-| **天将（Tianjiang）** | **TITMAS 治理思想的 Local-First 桌面端前哨**——跨智能体研发治理总控台，围绕「四槽一核」（自定义微窗 / Skill 插槽 / 外部回执与轻探针 / 受监督 MCP），把行动闸门、外置防篡改信任根、改版级联重验与防停摆哨兵做成日常可用的 macOS 原生工作台 | **私有核心本地内测演进中**（尚未公开发布正式签名安装包）；下一步将率先开源**非核心互操作套件**（`skill-plug/1`、`custom-module-widget/1`、`external-cell-receipt/1` 开放 Schema、模板、测试向量与离线自检工具） |
+### 公开验证与历史参考入口
 
-### 怎么参与（非核心开源与生态共建）
+- **查看案例**：[AI开发交付审计官](https://github.com/joy7758/ai-delivery-auditor)（项目说明与合成交付复核案例展示，非在线 SaaS 服务）
+- **本地校验回执**：[Agent Receipt Validator MCP](https://github.com/joy7758/agent-receipt-validator-mcp) · [Verify Agent Receipt Action](https://github.com/joy7758/verify-agent-receipt-action)（已核实公开的本地回执校验工具）
+- **公开证据演示与协议**：[Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo) · [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol) · [RedCrag AEP](https://github.com/joy7758/redcrag-aep)
+- **历史参考**：[Digital Biosphere Architecture](https://github.com/joy7758/digital-biosphere-architecture)（早期架构探索只读归档，不作为现行规范总入口）
 
-我正分阶段把 **TITMAS** 与 **天将** 的非核心部分（协议规范、校验工具、适配器模板与反例测试集）向社区开放，欢迎通过以下方式参与：
+> **清晰边界**：私有核心仓库与受控客户评估材料不公开；公开仓库仅用于机制说明、案例展示与独立回执校验，不构成核心开源、全面生产托管或无授权采用承诺。
 
-- **直接试用并提反例**：试用 [AI开发交付审计官](https://github.com/joy7758/ai-delivery-auditor)、[Verifiable Agent Demo](https://github.com/joy7758/verifiable-agent-demo) 及执行回执校验 MCP / GitHub Action，把误报、漏检和真实场景痛点通过 Issue 反馈给我；
-- **共建外围互操作生态**：后续开放天将与 TITMAS 非核心互操作套件后，欢迎一起扩展外部智能体适配器、自定义微窗模块、Skill 模板、评测基准与负例向量；
-- **清晰边界**：核心策略引擎、防绕过机制与安全信任根保持私有；公开资产用于可发现、可接入与独立验证，不代表核心开源、正式生产可用或外部采用承诺。
+## 重点说明｜AI开发交付审计官
 
-## 重点介绍｜AI开发交付审计官
+**帮你核对 AI 交付产物是否按原始需求落实。**
 
-**帮你发现 AI 开发跑偏，并把工作拉回原要求。**
+该仓库提供说明文档与合成交付复核案例：对照任务要求核查漏做、做错与“未完成却报完成”的情况。如需了解设计思路与样例输出，请阅读仓库内说明与案例：
 
-我们原创设计的 Skill：对照你的要求，查漏做、查做错、查“没做好就说完成”，给出修改清单，改完后再检查。适合用 AI 做网站、脚本和小工具的人。
-
-[了解它能帮你做什么](https://github.com/joy7758/ai-delivery-auditor) · [查看使用方法](https://github.com/joy7758/ai-delivery-auditor/blob/main/docs/usage.md)
+[查看案例说明](https://github.com/joy7758/ai-delivery-auditor) · [查看文档](https://github.com/joy7758/ai-delivery-auditor/blob/main/docs/usage.md)
 
 ## 当前研究主线：DCELL（数字细胞）
 
