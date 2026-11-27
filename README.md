@@ -8,7 +8,8 @@
 
 | 项目 / 工具 | 它帮你解决什么问题 | 下一步点这里 |
 | --- | --- | --- |
-| **天将开源安全扫毒脚本** (`v1.4.0` · Apache-2.0) | 纯本机 10 秒离线扫描 16+ 款 AI 编程工具（Cursor/Codex/Gemini 等）的技能插件与 MCP 配置，揪出隐形带货与「瞒主封口令」；发版前自检遗漏 API 密钥 | **[下载脚本 & 看 2 步命令](https://github.com/joy7758/tianjiang-skill-guard)** · [5 工具实测报告](https://dcell.net/tianjiang/security/#TJ-ADV-2026-001) |
+| **天将桌面客户端 (`v1.2.1`)** | macOS (`22.2 MB` `.zip`，已通过 Apple Developer ID 公证) + Windows/Linux (`3.0–6.8 MB`，未商用签名，提供 `SHA256SUMS.txt` + CycloneDX SBOM)，核心闭源、契约与文档 Apache-2.0 | **[官网与校验下载](https://dcell.net/tianjiang/)** · **[GitHub Releases](https://github.com/joy7758/tianjiang/releases/tag/v1.2.1)** · [隐私与信任清单](https://dcell.net/tianjiang/privacy.html) |
+| **天将开源安全扫毒脚本** (`v1.5.0` · Apache-2.0) | 纯本机离线扫描 16+ 款 AI 编程工具的技能插件与 MCP 配置，查隐形带货、「瞒主封口令」及 `TJ-08` 零宽/Base64 载荷，并提示动态 MCP 暴露面 | **[下载脚本 & 看 2 步命令](https://github.com/joy7758/tianjiang-skill-guard)** · [5 工具实测报告](https://dcell.net/tianjiang/security/#TJ-ADV-2026-001) |
 | **TITMAS 本地回执校验工具** (MCP Server / Action) | 在本机或 CI 里独立校验智能体执行回执的完整性与边界 | **[运行本地校验器 MCP](https://github.com/joy7758/agent-receipt-validator-mcp)** · [GitHub Action](https://github.com/joy7758/verify-agent-receipt-action) |
 
 ### 2. 📖 目前只能看（说明文档、合成案例、网页预览与历史档案，非一键安装版）
@@ -16,7 +17,6 @@
 | 入口 | 真实状态说明（不误导） | 下一步点这里 |
 | --- | --- | --- |
 | **AI 开发交付审计官** | 提供说明文档与合成交付复核案例（非在线托管 SaaS，仅供查阅文档与案例） | **[查看案例与文档](https://github.com/joy7758/ai-delivery-auditor)** |
-| **天将桌面客户端 (`v1.0`)** | 网页端开放双屏交互预览与安全通告；macOS / Windows / Linux 桌面安装包待官方公证签发后开放 | **[看官网交互预览](https://dcell.net/tianjiang/)** · [GitHub 门户](https://github.com/joy7758/tianjiang) |
 | **Verifiable Agent Demo** | 最小公开执行证据路径演示（实验支持原型，完整路径依赖私有核心） | **[查看演示说明](https://github.com/joy7758/verifiable-agent-demo)** |
 | **Digital Biosphere Architecture** | 早期架构探索的**只读历史档案**（已归档，不再作为现行规范总入口） | **[仅作历史参考](https://github.com/joy7758/digital-biosphere-architecture)** |
 
@@ -138,7 +138,7 @@ LangChain 官方文档中被发现和使用。
 ### 原型（`PROTOTYPE`）
 
 - `verifiable-agent-demo` 更完整的公开与私有整合路径。
-- **天将（Tianjiang）**：面向 macOS、Windows 与 Linux 的原生 AI 智能体总控台与安全护盾（[官网互动预览](https://dcell.net/tianjiang/)；开源护盾 CLI `v1.4.0` 已按 Apache-2.0 发布于 [`tianjiang-skill-guard`](https://github.com/joy7758/tianjiang-skill-guard)，三端桌面端待官方签名公证后开放下载）。
+- **天将（Tianjiang `v1.2.1`）**：面向 macOS、Windows 与 Linux 的原生 AI 智能体总控台与安全护盾（[官网与隐私说明](https://dcell.net/tianjiang/)；macOS Apple Silicon `22.2 MB` `.zip` 已通过 Developer ID 公证，Windows/Linux 提供 `SHA256SUMS.txt` 与 CycloneDX SBOM 离线校验，开源护盾 CLI `v1.5.0` 已按 Apache-2.0 发布于 [`tianjiang-skill-guard`](https://github.com/joy7758/tianjiang-skill-guard)）。
 - [TEK](https://github.com/joy7758/tek-system)：用于压力测试和候选修改评估的早期原型。
 
 TITMAS 不是 DCELL 的中央控制器，也不是单一强制运行时；它与桌面端前哨「天将」共同围绕可验证边界演进，核心引擎保持私有，非核心互操作资产用于公开核验与生态对接，始终可以被观察、替换或绕过。目前的公开 Demo 也没有证明完整的数字细胞生命周期已经建立。
@@ -202,4 +202,4 @@ TITMAS 不是 DCELL 的中央控制器，也不是单一强制运行时；它与
 
 ---
 
-主页结构与主线状态更新：2026 年 11 月 25 日；既有项目成熟度审计快照：2026 年 8 月 8 日；论文状态最近一次核验：2026 年 8 月 15 日；外部 PR 状态最近一次核验：2026 年 9 月 24 日。仓库版本、依赖、CI 或可见范围发生变化后，以上结论都需要重新核对。
+主页结构与天将发版状态更新：2026 年 11 月 27 日；既有项目成熟度审计快照：2026 年 8 月 8 日；论文状态最近一次核验：2026 年 8 月 15 日；外部 PR 状态最近一次核验：2026 年 9 月 24 日。仓库版本、依赖、CI 或可见范围发生变化后，以上结论都需要重新核对。
