@@ -1,6 +1,6 @@
 # 张斌｜为自主 AI 系统构建可信基础设施
 
-我是一名研究工程师，正在构建可核验的 AI 智能体基础设施与本地协同安全工具。核心产品引擎保持商业私有，只把**立即可用的本地工具**与**可核验的公开案例**摆在明面——方便你在 **3 秒内分清：现在能用什么、哪些只能看、下一步点哪里**（总入口见 **[dcell.net](https://dcell.net/)**）。
+我是一名研究工程师，正在构建可核验的 AI 智能体基础设施与 **红岩 RedCrag（`rc`）** 本地隐形代码监理。商业团队控制面与私有引擎保持受控，只把**立即可用的开源工具**与**可核验的公开案例**摆在明面——方便你在 **3 秒内分清：现在能用什么、哪些只能看、下一步点哪里**（`dcell.net` 为研究与架构档案总入口；`redcrag.cn` 独立官网正在办理 ICP 备案，当前开源主仓位于 **[`joy7758/redcrag`](https://github.com/joy7758/redcrag)**）。
 
 ## 一眼看清：现在能用什么 / 哪些只能看 / 哪些需授权
 
@@ -8,14 +8,15 @@
 
 | 项目 / 工具 | 它帮你解决什么问题 | 下一步点这里 |
 | --- | --- | --- |
-| **天将桌面客户端 (`v1.2.1`)** | macOS (`22.2 MB` `.zip`，已通过 Apple Developer ID 公证) + Windows/Linux (`3.0–6.8 MB`，未商用签名，提供 `SHA256SUMS.txt` + CycloneDX SBOM)，核心闭源、契约与文档 Apache-2.0 | **[官网与校验下载](https://dcell.net/tianjiang/)** · **[GitHub Releases](https://github.com/joy7758/tianjiang/releases/tag/v1.2.1)** · [隐私与信任清单](https://dcell.net/tianjiang/privacy.html) |
-| **天将开源安全扫毒脚本** (`v1.5.0` · Apache-2.0) | 纯本机离线扫描 16+ 款 AI 编程工具的技能插件与 MCP 配置，查隐形带货、「瞒主封口令」及 `TJ-08` 零宽/Base64 载荷，并提示动态 MCP 暴露面 | **[下载脚本 & 看 2 步命令](https://github.com/joy7758/tianjiang-skill-guard)** · [5 工具实测报告](https://dcell.net/tianjiang/security/#TJ-ADV-2026-001) |
+| **红岩 RedCrag (`rc` / `redcrag` · `v0.1.0` · Apache-2.0)** | 纯 Go 1.22+ 零依赖单文件程序（`< 10 MB`）。写代码时彻底隐身不弹窗，只在 `git commit` / PR 交活瞬间执行 `< 20 ms` 硬门禁（防偷改测试、防加跳过、防逃检、防删必留字段、分块扫描密钥）、剥离可疑环境变量重跑测试、强制异构 AI 交叉对账（`can_self_approve = false`），并签发浏览器双击可离线验真的 `Ed25519` 单文件 HTML 验货单；仓内附 4 组 AI 暗改复现靶场 `repro_lab/run_4_sabotage_cases.py` | **[开源主仓与三端安装](https://github.com/joy7758/redcrag)** · `redcrag.cn`（备案中） |
+| **开源安全体检脚本 (`redcrag_skill_guard.py` / `tianjiang-skill-guard` · Apache-2.0)** | 纯本机离线扫描 AI 编程技能插件（`SKILL.md`）与 MCP 配置，拦截隐形商业带货、远端指令投毒、零宽字符、动态 `exec` 与危险引导（`RC-01..RC-09` 规则，纯 Python 3.9+ 标准库零依赖，已并入 `redcrag/guard/`） | **[脚本目录 (`joy7758/redcrag`)](https://github.com/joy7758/redcrag/tree/main/guard)** · **[独立历史脚本仓 (`v1.5.0`)](https://github.com/joy7758/tianjiang-skill-guard)** |
 | **TITMAS 本地回执校验工具** (MCP Server / Action) | 在本机或 CI 里独立校验智能体执行回执的完整性与边界 | **[运行本地校验器 MCP](https://github.com/joy7758/agent-receipt-validator-mcp)** · [GitHub Action](https://github.com/joy7758/verify-agent-receipt-action) |
 
-### 2. 📖 目前只能看（说明文档、合成案例、网页预览与历史档案，非一键安装版）
+### 2. 📖 目前只能看（说明文档、合成案例、历史原型与档案馆，非现行活跃桌面版）
 
 | 入口 | 真实状态说明（不误导） | 下一步点这里 |
 | --- | --- | --- |
+| **天将桌面客户端 (`v1.2.1` 历史原型)** | 早期面向 macOS / Windows / Linux 的桌面端原型（已于 2026 年 11 月 28 日冻结桌面 GUI 路线，不再为桌面窗口新增功能）；开发侧能力已收敛演进为无窗口的开源命令行监理 **[红岩 RedCrag (`rc`)](https://github.com/joy7758/redcrag)** | **[查看历史发版档案](https://github.com/joy7758/tianjiang/releases/tag/v1.2.1)** · [历史隐私与说明](https://dcell.net/tianjiang/privacy.html) |
 | **AI 开发交付审计官** | 提供说明文档与合成交付复核案例（非在线托管 SaaS，仅供查阅文档与案例） | **[查看案例与文档](https://github.com/joy7758/ai-delivery-auditor)** |
 | **Verifiable Agent Demo** | 最小公开执行证据路径演示（实验支持原型，完整路径依赖私有核心） | **[查看演示说明](https://github.com/joy7758/verifiable-agent-demo)** |
 | **Digital Biosphere Architecture** | 早期架构探索的**只读历史档案**（已归档，不再作为现行规范总入口） | **[仅作历史参考](https://github.com/joy7758/digital-biosphere-architecture)** |
@@ -124,6 +125,7 @@ LangChain 官方文档中被发现和使用。
 
 ### 已实现（`IMPLEMENTED`）
 
+- [红岩 RedCrag (`rc` / `redcrag` · `v0.1.0`)](https://github.com/joy7758/redcrag) 中经过 Go 单元测试与离线 Node.js 验证的提交门禁检查、`clean_subprocess_env` 测试重跑、以及浏览器零依赖离线 RFC 8032 `Ed25519`《AI 代码验货单》签发与验真能力（团队托管云端公证与即时通讯审批卡片目前仍为私有试点方案，未作为公共 SaaS 开放）。
 - [Persona Object Protocol](https://github.com/joy7758/persona-object-protocol)
   中经过测试、带版本的身份与人格对象能力。
 
@@ -138,10 +140,10 @@ LangChain 官方文档中被发现和使用。
 ### 原型（`PROTOTYPE`）
 
 - `verifiable-agent-demo` 更完整的公开与私有整合路径。
-- **天将（Tianjiang `v1.2.1`）**：面向 macOS、Windows 与 Linux 的原生 AI 智能体总控台与安全护盾（[官网与隐私说明](https://dcell.net/tianjiang/)；macOS Apple Silicon `22.2 MB` `.zip` 已通过 Developer ID 公证，Windows/Linux 提供 `SHA256SUMS.txt` 与 CycloneDX SBOM 离线校验，开源护盾 CLI `v1.5.0` 已按 Apache-2.0 发布于 [`tianjiang-skill-guard`](https://github.com/joy7758/tianjiang-skill-guard)）。
+- **天将桌面原型（Tianjiang `v1.2.1` · 已冻结归档）**：早期面向 macOS、Windows 与 Linux 的桌面端原型；其桌面窗口路线已于 2026 年 11 月 28 日冻结归档，开发侧代码监理能力现由无窗口开源 CLI [`红岩 RedCrag`](https://github.com/joy7758/redcrag) 承接。
 - [TEK](https://github.com/joy7758/tek-system)：用于压力测试和候选修改评估的早期原型。
 
-TITMAS 不是 DCELL 的中央控制器，也不是单一强制运行时；它与桌面端前哨「天将」共同围绕可验证边界演进，核心引擎保持私有，非核心互操作资产用于公开核验与生态对接，始终可以被观察、替换或绕过。目前的公开 Demo 也没有证明完整的数字细胞生命周期已经建立。
+TITMAS 不直接作为任何开源仓库的中央强控运行态；团队私有控制面与公开侧开源监理「红岩 RedCrag」围绕可验证边界演进，开源 CLI 始终可脱离商业托管在本机独立运行。目前的公开 Demo 也没有证明完整的数字细胞生命周期已经建立。
 
 ### 研究方向（`RESEARCH_DIRECTION`）
 
@@ -202,4 +204,4 @@ TITMAS 不是 DCELL 的中央控制器，也不是单一强制运行时；它与
 
 ---
 
-主页结构与天将发版状态更新：2026 年 11 月 27 日；既有项目成熟度审计快照：2026 年 8 月 8 日；论文状态最近一次核验：2026 年 8 月 15 日；外部 PR 状态最近一次核验：2026 年 9 月 24 日。仓库版本、依赖、CI 或可见范围发生变化后，以上结论都需要重新核对。
+主页结构与红岩 `RedCrag v0.1.0` 发布状态更新：2026 年 11 月 28 日；既有项目成熟度审计快照：2026 年 8 月 8 日；论文状态最近一次核验：2026 年 8 月 15 日；外部 PR 状态最近一次核验：2026 年 9 月 24 日。仓库版本、依赖、CI 或可见范围发生变化后，以上结论都需要重新核对。
